@@ -30,7 +30,7 @@
     <p class="updated">Last updated: 17 December 2026</p>
 
     <div class="summary">
-      <p><strong>The short version:</strong> your books, notes and voice notes stay on your own devices. There’s no ads and no tracking. We only receive what you choose to send: feedback, and, if you use the optional <strong>SpeakBook Cloud</strong> voices, the chapters you ask it to read (deleted once the audio is on your device).</p>
+      <p><strong>The short version:</strong> your books, notes and voice notes stay on your own devices. There’s no ads and no tracking. We only receive what you choose to send: feedback, and, if you use the optional <strong>SpeakBook Cloud</strong> voices, the chapters you ask it to read and any personal voice sample you choose for them.</p>
     </div>
 
     <p>SpeakBook (“SpeakBook: Read Books Aloud” on the App Store) is a reading app for iPhone, iPad and Mac made by Ashton Miller (“we”, “us”). This policy explains what happens to your information when you use it.</p>
@@ -54,10 +54,11 @@
       <li>a <strong>random device ID</strong> made by the app (so one subscription works on up to 5 devices) and the listening hours you’ve used this billing period;</li>
       <li>on iPhone and iPad, <strong>Apple’s signed record of your purchase or subscription</strong> (never your card or Apple ID details); on the Mac website version, <strong>Stripe</strong> handles the payment and has your email and card. We keep payment references and purchase status to provide access and handle refunds.</li>
     </ul>
-    <p>Our service runs on <strong>Cloudflare</strong> (United States and worldwide), and the audio is made on graphics computers we rent from <strong>SaladCloud</strong>. These can be independently owned computers on SaladCloud’s distributed network. They process the chapter text and, if selected, your voice sample to generate speech. Use on-device voices or your own Mac if you prefer to keep that material on your devices. Chapter text, your voice recording and the audio are deleted as soon as your device has the audio, and in any case within 7 days. The device ID and usage counts are kept while your subscription is active and removed after devices stop being used for 30 days. We never use any of this to train AI models, and never share it except with these providers to run the service.</p>
+    <p>We use <strong>Cloudflare</strong> to receive your request and hold temporary files. We rent computers on <strong>SaladCloud</strong> to generate speech. Those computers can be independently owned and located in other countries. We check a signed identity from SaladCloud before sharing a chapter with a computer in our service. That computer needs to read the text and, if you select a personal voice, process its recording and transcript. This check cannot guarantee the security of the underlying computer. Keep sensitive material on your own device or Mac. We don’t use your content to train AI models.</p>
+    <p>We remove the chapter text, personal recording and transcript from Cloud storage when generation finishes. We remove generated audio when the app collects the job. We also run cleanup for cancelled, failed and abandoned jobs, with a seven-day expiry for temporary files. We remove inactive device IDs after 30 days. We keep subscription and usage records separately to enforce listening limits, maintain purchases and handle refunds. Those records can outlast the subscription and do not contain your chapter text or voice recording.</p>
 
     <h2>Your own voice (optional)</h2>
-    <p>You can record a short sample of your own voice so SpeakBook can make a reading voice from it. Only record your own voice, or someone who is with you and agrees. The sample is kept on your devices and copied to your own Mac through device sync. If you use it with SpeakBook Cloud, it’s sent to our service as described above and deleted within 7 days. We don’t use it to identify you. Delete it any time in the app where your voices are listed, and it’s removed from your devices.</p>
+    <p>You can record a short sample of your own voice so SpeakBook can make a reading voice from it. Only record your own voice or an adult who is with you and agrees. Get their permission for Cloud processing separately before using their voice in Cloud. The sample is kept on your devices and copied to your own Mac through device sync. If you use it with SpeakBook Cloud, it’s sent to our service as described above and deleted within 7 days. We don’t use it to identify you. You can delete the saved sample from your voice list. Deleting it does not erase audio you already downloaded. To stop new uploads, turn off Cloud processing in SpeakBook Cloud settings on each device where that control is available. This also requests cancellation of pending jobs from that device. Jobs may finish if the request cannot reach us. You can also contact us for help stopping processing or deleting data.</p>
 
     <h2>Other information that leaves your device</h2>
     <ol>
@@ -92,18 +93,18 @@
     </ul>
 
     <h2>This website</h2>
-    <p>This website is hosted on GitHub Pages. It uses no cookies, analytics or trackers. GitHub may log basic request details (such as your internet address) to run the service, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
+    <p>This website is hosted on Cloudflare Pages. We do not use advertising or analytics cookies. Cloudflare may process basic request details, including your internet address, to serve and secure the site. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s privacy policy</a>.</p>
 
     <h2>Children</h2>
     <p>SpeakBook is suitable for all ages and doesn’t knowingly collect personal information from children under 13. Recording a voice to make a reading voice, and buying SpeakBook Cloud, are for people 18 or older (or with a parent’s permission).</p>
 
     <h2>Where your information goes, and why</h2>
-    <p>We use the information above only to provide what you asked for (making audio, unlocking purchases, answering feedback). Our providers (Cloudflare, SaladCloud, Stripe, GitHub, Apple) process it for us and may be in the United States or other countries. Where the GDPR or UK GDPR applies, our legal basis is performing our agreement with you, or your consent for your voice recording, which you can withdraw by deleting it.</p>
+    <p>We use the information above only to provide what you asked for (making audio, unlocking purchases, answering feedback). Our providers (Cloudflare, SaladCloud, Stripe, GitHub, Apple) process it for us and may be in the United States or other countries. Where the GDPR or UK GDPR applies, our legal basis is performing our agreement with you, or your consent for your voice recording. You can withdraw that consent as described above or contact us.</p>
 
     <h2>Keeping and deleting your information</h2>
     <ul>
       <li>Everything on your devices is deleted when you delete the app (and its SpeakBook folder).</li>
-      <li>SpeakBook Cloud chapter text and voice recordings: deleted when your device has the audio, at most 7 days.</li>
+      <li>Temporary SpeakBook Cloud files expire after seven days if they haven’t already been deleted.</li>
       <li>Feedback you sent is kept as long as it’s useful for improving the app. To have it deleted, email us with roughly when you sent it, and we’ll delete it.</li>
     </ul>
 
