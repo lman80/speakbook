@@ -14,17 +14,17 @@ Key facts (checked December 19, 2026):
 
 ## Pages
 
-- [Home](https://speakbook.ashcoHQ.com/): what SpeakBook does, prices, features
-- [EPUB to audiobook](https://speakbook.ashcoHQ.com/epub-to-audiobook/): turn DRM-free EPUBs into audiobooks on iPhone, free and offline
-- [Read EPUB aloud on iPhone](https://speakbook.ashcoHQ.com/read-epub-aloud-iphone/): read EPUB books aloud on iPhone and iPad
-- [Read PDFs aloud on iPhone](https://speakbook.ashcoHQ.com/read-pdf-aloud-iphone/): PDFs read aloud without headers and page numbers; Speak Screen compared
-- [Best apps to read EPUB aloud on iPhone (2026)](https://speakbook.ashcoHQ.com/best-apps-to-read-epub-aloud-iphone/): 8 apps compared, with sources; we make SpeakBook
-- [Speechify alternative](https://speakbook.ashcoHQ.com/speechify-alternative/): SpeakBook and Speechify compared
-- [Voice Dream Reader alternative](https://speakbook.ashcoHQ.com/voice-dream-reader-alternative/): SpeakBook and Voice Dream compared
+- [Home](https://speakbook.ashcohq.com/): what SpeakBook does, prices, features
+- [EPUB to audiobook](https://speakbook.ashcohq.com/epub-to-audiobook/): turn DRM-free EPUBs into audiobooks on iPhone, free and offline
+- [Read EPUB aloud on iPhone](https://speakbook.ashcohq.com/read-epub-aloud-iphone/): read EPUB books aloud on iPhone and iPad
+- [Read PDFs aloud on iPhone](https://speakbook.ashcohq.com/read-pdf-aloud-iphone/): PDFs read aloud without headers and page numbers; Speak Screen compared
+- [Best apps to read EPUB aloud on iPhone (2026)](https://speakbook.ashcohq.com/best-apps-to-read-epub-aloud-iphone/): 8 apps compared, with sources; we make SpeakBook
+- [Speechify alternative](https://speakbook.ashcohq.com/speechify-alternative/): SpeakBook and Speechify compared
+- [Voice Dream Reader alternative](https://speakbook.ashcohq.com/voice-dream-reader-alternative/): SpeakBook and Voice Dream compared
 
 ## Optional
 
-- [Support](https://speakbook.ashcoHQ.com/support/): help and contact
-- [Privacy](https://speakbook.ashcoHQ.com/privacy/): what is processed, including SpeakBook Cloud
-- [Terms](https://speakbook.ashcoHQ.com/terms/): purchase and subscription terms
+- [Support](https://speakbook.ashcohq.com/support/): help and contact
+- [Privacy](https://speakbook.ashcohq.com/privacy/): what is processed, including SpeakBook Cloud
+- [Terms](https://speakbook.ashcohq.com/terms/): purchase and subscription terms
 - [AshCo](https://ashcohq.com/): the company and its other apps

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://speakbook.ashcoHQ.com/sitemap.xml
+Sitemap: https://speakbook.ashcohq.com/sitemap.xml
