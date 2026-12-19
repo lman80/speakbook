@@ -189,6 +189,56 @@ h1, h2, h3 { text-wrap: balance; font-family: var(--serif); font-weight: 600; le
 .notfound h1 { font-size: 44px; }
 .notfound p { color: var(--ink-soft); }
 
+
+/* Landing pages (search) */
+.steps-band, .compare-band { padding: 88px 0; background: var(--card); border-block: 1px solid var(--hairline); text-align: center; }
+.steps-band h2, .compare-band h2, .formats h2, .faq h2 { font-size: clamp(32px, 4.4vw, 48px); }
+.steps { list-style: none; counter-reset: step; padding: 0; margin: 48px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; text-align: left; }
+.steps li { counter-increment: step; background: var(--paper); border: 1px solid var(--hairline); border-radius: var(--radius); padding: 24px; color: var(--ink-soft); font-size: 16px; }
+.steps li::before { content: counter(step); display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; margin-bottom: 14px; color: #fff; font-weight: 700; background: linear-gradient(180deg, var(--flame-1), var(--flame-2)); }
+.steps strong { display: block; font: 600 22px/1.2 var(--serif); color: var(--ink); margin-bottom: 6px; }
+.table-scroll { overflow-x: auto; margin: 44px auto 0; max-width: 920px; border: 1px solid var(--hairline); border-radius: var(--radius); background: var(--paper); }
+.compare { width: 100%; border-collapse: collapse; text-align: left; font-size: 15px; line-height: 1.45; min-width: 560px; }
+.compare th, .compare td { padding: 14px 18px; border-top: 1px solid var(--hairline); vertical-align: top; color: var(--ink-soft); }
+.compare thead th { border-top: 0; font: 600 18px/1.2 var(--serif); color: var(--ink); }
+.compare thead th:nth-child(2) { color: var(--accent); }
+.compare tbody th { font-weight: 600; color: var(--ink); width: 22%; }
+.compare td { width: 39%; }
+.compare td:nth-child(2), .compare thead th:nth-child(2) { background: color-mix(in srgb, var(--accent-soft) 45%, transparent); }
+.compare strong { color: var(--ink); white-space: nowrap; }
+.compare-band .fine { max-width: 760px; margin: 18px auto 0; color: var(--ink-soft); }
+.formats { padding: 88px 0 24px; text-align: center; }
+.formats .lede { margin-inline: auto; max-width: 720px; text-wrap: balance; }
+.note { max-width: 720px; margin: 28px auto 0; padding: 18px 22px; border-radius: 16px; background: var(--accent-soft); color: var(--ink-soft); text-align: left; font-size: 16px; }
+.note strong { color: var(--ink); }
+.faq { padding: 72px 0 88px; }
+.faq .wrap { max-width: 720px; }
+.faq h2 { margin-bottom: 24px; text-align: center; }
+.faq details { border-top: 1px solid var(--hairline); padding: 18px 4px; }
+.faq details:last-of-type { border-bottom: 1px solid var(--hairline); }
+.faq summary { cursor: pointer; font-weight: 600; font-size: 18px; color: var(--ink); list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--accent); font-weight: 400; font-size: 24px; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin: 10px 0 0; color: var(--ink-soft); }
+@media (max-width: 900px) { .steps { grid-template-columns: 1fr; } .steps-band, .compare-band { padding: 64px 0; } }
+
+.hero-landing .wrap { align-items: start; }
+.hero-landing h1 { font-size: clamp(40px, 5.2vw, 64px); }
+.hero-landing .hero-phones { margin-top: 24px; }
+@media (max-width: 640px) {
+  .table-scroll { border: 0; background: none; overflow: visible; }
+  .compare, .compare tbody, .compare tr, .compare th, .compare td { display: block; width: auto; min-width: 0; }
+  .compare thead { display: none; }
+  .compare tr { background: var(--paper); border: 1px solid var(--hairline); border-radius: 16px; padding: 14px 16px; margin-bottom: 10px; }
+  .compare tbody th, .compare td { border: 0; padding: 4px 0; }
+  .compare tbody th { font-size: 16px; margin-bottom: 4px; width: auto; }
+  .compare td { background: none !important; padding: 6px 0; }
+  .compare td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
+  .compare td:nth-child(2)::before { color: var(--accent); }
+  .compare td + td { border-top: 1px dashed var(--hairline); margin-top: 6px; padding-top: 10px; }
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .hero { padding-top: 48px; }
