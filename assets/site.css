@@ -93,6 +93,19 @@ h1, h2, h3 { text-wrap: balance; font-family: var(--serif); font-weight: 600; le
 .btn.ghost { color: var(--ink); background: var(--card); border: 1px solid var(--hairline); box-shadow: none; }
 .fine { font-size: 13px; color: var(--ink-faint); margin: 14px 0 0; }
 
+/* Prices: free and paid, one row each (hero) */
+.plans { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 8px; max-width: 480px; }
+.plans li {
+  display: grid; grid-template-columns: 96px 1fr; column-gap: 16px; align-items: baseline;
+  padding: 14px 18px; border-radius: 16px; background: var(--card); border: 1px solid var(--hairline);
+  font-size: 14px; line-height: 1.45; color: var(--ink-soft); text-align: left; text-wrap: pretty;
+}
+.plans strong { font-size: 16px; color: var(--ink); }
+.plan-price { grid-row: span 2; font: 700 22px/1.15 var(--sans); letter-spacing: -0.02em; color: var(--accent); }
+.plan-price small { display: block; font-size: 13px; font-weight: 600; letter-spacing: 0; }
+.hero .fine { color: var(--ink-soft); }
+.final-sub { color: var(--ink-soft); margin: 14px auto 0; max-width: 46ch; text-wrap: balance; }
+
 /* Phones */
 .phone {
   position: relative; border-radius: 46px; padding: 10px; background: #1b1814;
@@ -184,6 +197,7 @@ h1, h2, h3 { text-wrap: balance; font-family: var(--serif); font-weight: 600; le
   .hero-icon { margin-inline: auto; }
   .hero .lede { margin-inline: auto; }
   .hero .ctas { justify-content: center; }
+  .plans { margin-inline: auto; }
   .hero-phones { min-height: 0; max-width: 420px; margin: 0 auto; width: 100%; }
   .feature { padding: 64px 0; }
   .feature.flip .text { order: 0; }
@@ -200,5 +214,7 @@ h1, h2, h3 { text-wrap: balance; font-family: var(--serif); font-weight: 600; le
   .lede { font-size: 19px; }
   .hero-icon { width: 92px; height: 92px; border-radius: 21px; }
   .badge img, .btn { height: 50px; }
+  .plans li { grid-template-columns: 74px 1fr; column-gap: 12px; padding: 12px 14px; }
+  .plan-price { font-size: 20px; }
   .site-footer .wrap { flex-direction: column; align-items: flex-start; }
 }
