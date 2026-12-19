@@ -10,7 +10,7 @@
   <link rel="icon" type="image/png" href="../favicon.png">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
   <link rel="canonical" href="https://speakbook.ashcoHQ.com/speechify-alternative/">
-  <link rel="stylesheet" href="../assets/site.css?v=20261219c">
+  <link rel="stylesheet" href="../assets/site.css?v=20261219d">
   <meta property="og:title" content="A Free Speechify Alternative for Your Own Books | SpeakBook">
   <meta property="og:description" content="Read your own books aloud for free. Studio voices $4.99 once, versus Speechify Premium at $139 a year.">
   <meta property="og:image" content="https://speakbook.ashcoHQ.com/assets/og.png">
@@ -21,11 +21,26 @@
 {
  "@context": "https://schema.org",
  "@type": "SoftwareApplication",
- "name": "SpeakBook: Read Books Aloud",
+ "@id": "https://speakbook.ashcoHQ.com/#app",
+ "name": "SpeakBook",
+ "alternateName": "SpeakBook: Read Books Aloud",
  "url": "https://speakbook.ashcoHQ.com/",
- "applicationCategory": "BookApplication",
+ "applicationCategory": "MultimediaApplication",
  "operatingSystem": "iOS 18, iPadOS 18, macOS 15",
  "downloadUrl": "https://apps.apple.com/app/id6818370979",
+ "sameAs": [
+  "https://apps.apple.com/app/id6818370979",
+  "https://ashcohq.com/#speakbook"
+ ],
+ "publisher": {
+  "@type": "Organization",
+  "@id": "https://ashcohq.com/#org",
+  "name": "Ashco",
+  "url": "https://ashcohq.com/"
+ },
+ "author": {
+  "@id": "https://ashcohq.com/#org"
+ },
  "offers": [
   {
    "@type": "Offer",
@@ -235,11 +250,15 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <span>© 2026 Ashton Miller</span>
+    <span>© 2026 Ashton Miller · <a href="https://ashcohq.com/">An AshCo app</a></span>
     <nav aria-label="Footer">
       <a href="../">Home</a>
       <a href="../read-epub-aloud-iphone/">Read EPUB aloud</a>
+      <a href="../epub-to-audiobook/">EPUB to audiobook</a>
+      <a href="../read-pdf-aloud-iphone/">Read PDFs aloud</a>
+      <a href="../best-apps-to-read-epub-aloud-iphone/">Best EPUB read-aloud apps</a>
       <a href="../speechify-alternative/">Speechify alternative</a>
+      <a href="../voice-dream-reader-alternative/">Voice Dream alternative</a>
       <a href="../privacy/">Privacy</a>
       <a href="../support/">Support</a>
       <a href="../terms/">Terms</a>
