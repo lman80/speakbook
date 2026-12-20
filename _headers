@@ -1,0 +1,5 @@
+# Cloudflare Pages response headers.
+# The same site is also reachable at speakbook.pages.dev (Cloudflare's default address).
+# Keep that copy out of search results so only speakbook.ashcohq.com is indexed.
+https://speakbook.pages.dev/*
+  X-Robots-Tag: noindex

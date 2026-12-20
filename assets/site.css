@@ -268,3 +268,62 @@ h1, h2, h3 { text-wrap: balance; font-family: var(--serif); font-weight: 600; le
   .plan-price { font-size: 20px; }
   .site-footer .wrap { flex-direction: column; align-items: flex-start; }
 }
+
+/* SEO pages, Dec 2026: date line, direct answer, roundup article, related links */
+.updated { font-size: 14px; color: var(--ink-faint); margin: 16px 0 0; }
+.hero-landing .lede.answer { font-size: 19px; max-width: 44ch; }
+.feature .text > p:not(.eyebrow) { color: var(--ink-soft); margin: 22px 0 0; }
+.compare caption { caption-side: top; padding: 14px 18px 0; text-align: left; font-size: 13px; color: var(--ink-soft); }
+.compare thead th small { display: block; font: 400 13px/1.3 var(--sans); color: var(--ink-soft); margin-top: 4px; }
+.compare.ours-last td:nth-child(2), .compare.ours-last thead th:nth-child(2) { background: none; color: var(--ink-soft); }
+.compare.ours-last thead th:nth-child(2) { color: var(--ink); }
+.compare.ours-last td:nth-child(3), .compare.ours-last thead th:nth-child(3) { background: color-mix(in srgb, var(--accent-soft) 45%, transparent); }
+.compare.ours-last thead th:nth-child(3) { color: var(--accent); }
+.table-scroll.wide { max-width: 1072px; }
+.compare.wide { font-size: 14px; min-width: 1000px; }
+.compare.wide th, .compare.wide td { width: auto; padding: 12px 14px; }
+.compare.wide tbody th { width: 17%; }
+.compare.wide td:nth-child(2), .compare.wide thead th:nth-child(2) { background: none; }
+.compare.wide thead th { font-size: 15px; color: var(--ink); }
+.compare.wide tr.ours th, .compare.wide tr.ours td { background: color-mix(in srgb, var(--accent-soft) 45%, transparent); }
+.compare.wide strong { white-space: normal; }
+.compare-band .note { margin-top: 22px; }
+.article-hero { padding: 64px 0 56px; }
+.article-hero .wrap { max-width: 800px; }
+.article-hero h1 { font-size: clamp(38px, 5.4vw, 60px); }
+.article-hero .disclosure { margin: 26px 0 0; max-width: none; }
+.short-h { font-size: 26px; margin: 36px 0 0; }
+.article-hero .answer { font-size: 19px; color: var(--ink-soft); margin: 12px 0 0; }
+.picks { margin: 14px 0 0; padding-left: 22px; color: var(--ink-soft); display: grid; gap: 8px; }
+.picks strong { color: var(--ink); }
+.apps { padding: 72px 0 24px; }
+.apps .wrap { max-width: 800px; }
+.app-entry { padding: 32px 0; border-top: 1px solid var(--hairline); color: var(--ink-soft); }
+.app-entry::after { content: ""; display: block; clear: both; }
+.app-entry h2 { font-size: clamp(28px, 3.6vw, 36px); margin-bottom: 14px; color: var(--ink); }
+.app-entry p { margin: 10px 0 0; }
+.app-entry p strong { color: var(--ink); }
+.app-entry ul { padding-left: 22px; display: grid; gap: 8px; }
+.app-entry.ours { background: var(--card); border: 1px solid var(--hairline); border-radius: var(--radius); padding: 28px; margin: 12px 0; }
+.app-entry .ctas { margin-top: 18px; }
+.entry-shot { float: right; width: 150px; margin: 0 0 16px 24px; border-radius: 22px; box-shadow: 0 18px 40px -20px rgba(60, 35, 10, .45); }
+.checklist { max-width: 620px; margin: 22px auto 0; padding-left: 22px; text-align: left; color: var(--ink-soft); display: grid; gap: 8px; }
+.fine.center { text-align: center; }
+.related { padding: 40px 0 48px; border-top: 1px solid var(--hairline); text-align: center; }
+.related h2 { font-size: 22px; }
+.related ul { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 14px; }
+.related a { display: inline-block; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); background: var(--card); text-decoration: none; font-size: 15px; }
+.related a:hover { border-color: var(--accent); }
+@media (max-width: 900px) { .hero-landing .lede.answer { margin-inline: auto; } }
+@media (max-width: 640px) {
+  .compare caption { display: block; padding: 0 0 12px; }
+  .compare.wide { min-width: 0; }
+  .compare.wide tbody th { width: auto; }
+  .compare.wide td:nth-child(2)::before, .compare.ours-last td:nth-child(2)::before { color: var(--ink-soft); }
+  .compare.ours-last td:nth-child(3)::before { color: var(--accent); }
+  .compare.wide tr.ours { background: color-mix(in srgb, var(--accent-soft) 45%, var(--paper)); }
+  .compare.wide tr.ours th, .compare.wide tr.ours td { background: none; }
+  .entry-shot { width: 110px; margin-left: 16px; }
+  .app-entry.ours { padding: 22px 18px; }
+}
+.compare.wide td:last-child { white-space: nowrap; }

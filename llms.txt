@@ -1,0 +1,30 @@
+# SpeakBook
+
+> SpeakBook is an iPhone, iPad and Mac app by AshCo (ashcoHQ.com) that reads the books you own aloud, like an audiobook player: DRM-free EPUB, PDF (including scanned PDFs), Word (.docx), RTF, Markdown and plain text, plus Safari articles and photos of printed pages. Its Natural voices run on the device, free and unlimited, offline after a one-time ~340 MB download. No account, no ads. App Store id 6818370979.
+
+Key facts (checked December 19, 2026):
+
+- Price: free. Optional Studio voices (lifelike narrators Julian and Everett) are $4.99 once; Studio audio is made on a Mac with Apple silicon. Bought on an iPhone, Studio voices include 30 days of SpeakBook Cloud. SpeakBook Cloud is $4.99 a month (Studio voices without a Mac, 30 listening hours a month).
+- Platforms: iPhone and iPad with iOS/iPadOS 18 or later; Macs with Apple silicon (macOS 15 or later). Not on Android or Windows. Not on EU App Stores. English only.
+- Listening: chapters, your place per book, a voice per book, 1x–3x speed, sleep timer, Lock Screen controls, words highlighted as they are read, voice notes pinned to the page.
+- Limits: it cannot open DRM-protected purchases from Kindle, Apple Books or Audible. It does not export MP3 or M4B files; you listen in the app.
+- Not the same as BookSpeak (a different EPUB app by another developer), the Ace Centre "SpeakBook" (a communication board) or SpeechBook.
+- Download: https://apps.apple.com/app/id6818370979
+- Maker: AshCo, https://ashcohq.com/ (contact: hello@ashcoHQ.com)
+
+## Pages
+
+- [Home](https://speakbook.ashcohq.com/): what SpeakBook does, prices, features
+- [EPUB to audiobook](https://speakbook.ashcohq.com/epub-to-audiobook/): turn DRM-free EPUBs into audiobooks on iPhone, free and offline
+- [Read EPUB aloud on iPhone](https://speakbook.ashcohq.com/read-epub-aloud-iphone/): read EPUB books aloud on iPhone and iPad
+- [Read PDFs aloud on iPhone](https://speakbook.ashcohq.com/read-pdf-aloud-iphone/): PDFs read aloud without headers and page numbers; Speak Screen compared
+- [Best apps to read EPUB aloud on iPhone (2026)](https://speakbook.ashcohq.com/best-apps-to-read-epub-aloud-iphone/): 8 apps compared, with sources; we make SpeakBook
+- [Speechify alternative](https://speakbook.ashcohq.com/speechify-alternative/): SpeakBook and Speechify compared
+- [Voice Dream Reader alternative](https://speakbook.ashcohq.com/voice-dream-reader-alternative/): SpeakBook and Voice Dream compared
+
+## Optional
+
+- [Support](https://speakbook.ashcohq.com/support/): help and contact
+- [Privacy](https://speakbook.ashcohq.com/privacy/): what is processed, including SpeakBook Cloud
+- [Terms](https://speakbook.ashcohq.com/terms/): purchase and subscription terms
+- [AshCo](https://ashcohq.com/): the company and its other apps
